@@ -1,4 +1,4 @@
-Welcome to the pynx584 wiki!
+Additional docs:
 
-[Panel setup](panel_setup)
-[Detailed Usage](detailed_usage)
+* [Panel setup](Setting-up-your-NX-alarm-panel)
+* [Detailed Usage](Detailed-Usage)
