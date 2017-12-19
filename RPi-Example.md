@@ -34,8 +34,11 @@ passwd root
 Nb. You can upgrade pynx584 by running: sudo pip3 install pynx584 --upgrade
 
 6. Insert your USB to serial device and give permission to the USB device for the pi user account:
+
 `sudo usermod -a -G dialout pi`
+
 Nb. If the usb-to-serial device is not detected, you may need to run:
+
 `apt-get install firmware-linux-free`
 
 7. Run pynx584_server at startup by modifying /etc/rc.local
