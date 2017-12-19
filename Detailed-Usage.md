@@ -9,44 +9,59 @@ nx584_server -h
 ```
 
 **_Display a summary summary of partitions and zone status:_**
+
 `nx584_client summary --host 192.168.1.100:5007`
 
 **_Output version of panel:_**
+
 `nx584_client version --host 192.168.1.100:5007`
 
 **_Tail (follow) realtime logs of nx584_server:_**
+
 `tail -f /home/pi/nx584.log`
 
 **_Show individual zone information:_**
+
 `nx584_client show --host 192.168.1.100:5007 --zone 1`
 
 **_Show individual partition information:_**
+
 `nx584_client show --host 192.168.1.100:5007 --partition 1`
 
 **_Arm alarm_**
+
 `nx584_client arm --partition 1 --host 192.168.1.100:5007`
 
 **_Arm in stay mode_**
+
 `nx584_client arm-stay --host 192.168.1.100:5007`
 
 **_Arm in away mode_**
+
 `nx584_client arm-stay --host 192.168.1.100:5007`
 
 **_Disarm alarm_**
+
 `nx584_client --host 192.168.1.100:5007 --master <USER PIN> disarm`
+
 **Nb. The --master argument does not imply the use of the alarm panels master/installer/program code/pin. Instead, it implies the use of a 'user' code/pin. It is best practice not to use the master code/pin where at all possible. Applying the 'master' role to a user account is likely a better option.**
 
 **_Get user info from panel - Requires user pin that has 'Master' access rights on the panel_**
+
 `nx584_client --host 192.168.1.100:5007 --user 1 --master <USER PIN> getuser`
 
 **_Show events_**
+
 `nx584_client --host 192.168.1.100:5007 --master <USER PIN> events`
 
 **_List all partitions_**
+
 `nx584_client --host 192.168.1.100:5007 --master <USER PIN> partitions`
 
 **_Bypass an individual zone._** Nb. User must have access to bypass zones on the panel.
+
 `nx584_client --host 192.168.1.100:5007 --master <USER PIN> --zone 2 bypass`
 
 **_Unbypass an individual zone. Nb. User must have access to unbypass zones on the panel._**
+
 `nx584_client --host 192.168.1.100:5007 --master <USER PIN> --zone 2 unbypass`
