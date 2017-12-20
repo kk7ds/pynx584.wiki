@@ -49,4 +49,6 @@ Add the following line (or similar):
 
 `sudo su - pi -c '/usr/local/bin/nx584_server --config /home/pi/config.ini --serial /dev/ttyUSB0 --baudrate 9600 --listen 192.168.1.100 --port 5007 --log /home/pi/nx584.log'`
 
-Nb. This will log output to /home/pi/nx584.log. Make sure log file exists, and that pi user has access to it (sudo chown pi /home/pi/nx584.log).
+Nb. This will log output to /home/pi/nx584.log. Make sure log file exists, and that pi user has access to it:
+
+`sudo chown pi /home/pi/nx584.log`
