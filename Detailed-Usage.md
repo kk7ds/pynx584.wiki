@@ -38,7 +38,7 @@ nx584_server -h
 
 **_Arm in away mode_**
 
-`nx584_client arm-stay --host 192.168.1.100:5007`
+`nx584_client arm-away --host 192.168.1.100:5007`
 
 **_Disarm alarm_**
 
