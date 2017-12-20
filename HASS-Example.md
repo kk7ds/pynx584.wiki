@@ -1,8 +1,11 @@
 **NOTE: These HomeAssistant details may be out-of-date; consult https://home-assistant.io for the latest**
 
 Once you have the nx584_server set up, you may wish to configure Home Assistant. There are three parts to this:
+
 1. NX584 Alarm Control Panel - This is used to display the current status of the panel (armed/disarmed) as well as arming and disarming the panel.
+
 For information on how to enable this in Home Assistant, go here: https://home-assistant.io/components/alarm_control_panel.nx584/
+
 TL;DR: Add this to your configuration.yaml:
 ```
 alarm_control_panel:
