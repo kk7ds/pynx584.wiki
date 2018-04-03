@@ -43,7 +43,7 @@ Nb. If the usb-to-serial device is not detected, you may need to run:
 
 7. Run pynx584_server at startup by modifying /etc/rc.local
 
-`sudo /etc/rc.local`
+`sudo nano /etc/rc.local`
 
 Add the following line (or similar):
 
