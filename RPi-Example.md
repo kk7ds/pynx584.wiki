@@ -42,7 +42,7 @@ Nb. If the usb-to-serial device is not detected, you may need to run:
 `apt-get install firmware-linux-free`
 
 7. Run pynx584_server at startup by modifying /etc/rc.local
-
+This do not function on newer rpi versions, use systemd services instead.
 `sudo nano /etc/rc.local`
 
 Add the following line (or similar):
