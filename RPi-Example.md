@@ -75,16 +75,16 @@ Enable the new servce you created.
 
 
 
-8. **Alternative method "This do not function on newer rpi versions, use 7. systemd services instead."**
+_8. Alternative method "This do not function on newer rpi versions, use 7. systemd service instead."_
  
-Run pynx584_server at startup by modifying /etc/rc.local
+_Run pynx584_server at startup by modifying /etc/rc.local_
 
-`sudo nano /etc/rc.local`
+_`sudo nano /etc/rc.local`_
 
-Add the following line (or similar):
+_Add the following line (or similar):_
 
-`sudo su - pi -c '/usr/local/bin/nx584_server --config /home/pi/config.ini --serial /dev/ttyUSB0 --baudrate 9600 --listen 192.168.1.100 --port 5007 --log /home/pi/nx584.log'`
+_`sudo su - pi -c '/usr/local/bin/nx584_server --config /home/pi/config.ini --serial /dev/ttyUSB0 --baudrate 9600 --listen 192.168.1.100 --port 5007 --log /home/pi/nx584.log'`_
 
-Nb. This will log output to /home/pi/nx584.log. Make sure log file exists, and that pi user has access to it:
+_Nb. This will log output to /home/pi/nx584.log. Make sure log file exists, and that pi user has access to it:_
 
-`sudo chown pi /home/pi/nx584.log`
+_`sudo chown pi /home/pi/nx584.log`_
