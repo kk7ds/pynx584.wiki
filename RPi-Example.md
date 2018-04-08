@@ -78,6 +78,7 @@ Enable the new servce you created.
 8. Alternative method "This do not function on newer rpi versions, use 7. systemd services instead."
  
 Run pynx584_server at startup by modifying /etc/rc.local
+
 `sudo nano /etc/rc.local`
 
 Add the following line (or similar):
