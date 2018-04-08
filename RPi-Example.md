@@ -65,10 +65,10 @@ Nb. This will log output to /home/pi/nx584.log. Make sure log file exists, and t
 `sudo chown pi /home/pi/nx584.log`
 
 Reload the systemd files
- `systemctl daemon-reload`
+`systemctl daemon-reload`
 
 Enable the new servce you created. 
- `systemctl enable nx584.service`
+`systemctl enable nx584.service`
 
 
 
