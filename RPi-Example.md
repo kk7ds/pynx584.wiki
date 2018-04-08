@@ -61,6 +61,9 @@ Add the following (or similar):
 > [Install]
 > WantedBy=multi-user.target
 
+Nb. This will log output to /home/pi/nx584.log. Make sure log file exists, and that pi user has access to it:
+`sudo chown pi /home/pi/nx584.log`
+
 Reload the systemd files
  `systemctl daemon-reload`
 
