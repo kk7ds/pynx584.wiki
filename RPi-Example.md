@@ -46,19 +46,20 @@ Nb. If the usb-to-serial device is not detected, you may need to run:
 `sudo nano /etc/systemd/system/nx584.service`
 
 Add the following (or similar):
-`[Unit]
-Description=NX584 daemon
-After=network.target
 
-[Service]
-Type=simple
-User=pi
-WorkingDirectory=/usr/local/bin/
-ExecStart=/usr/local/bin/nx584_server --config /home/pi/config.ini --serial /dev/ttyUSB0 --baudrate 9600 --listen localhost --port 5007 --log /home/pi/nx585.log
-Restart=on-failure
+> [Unit]
+> Description=NX584 daemon
+> After=network.target
 
-[Install]
-WantedBy=multi-user.target`
+> [Service]
+> Type=simple
+> User=pi
+> WorkingDirectory=/usr/local/bin/
+> ExecStart=/usr/local/bin/nx584_server --config /home/pi/config.ini --serial /dev/ttyUSB0 --baudrate 9600 --listen localhost --port 5007 --log /home/pi/nx585.log
+> Restart=on-failure
+
+> [Install]
+> WantedBy=multi-user.target
 
 Reload the systemd files
  `systemctl daemon-reload`
