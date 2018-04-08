@@ -41,14 +41,44 @@ Nb. If the usb-to-serial device is not detected, you may need to run:
 
 `apt-get install firmware-linux-free`
 
-7. Run pynx584_server at startup by modifying /etc/rc.local
-This do not function on newer rpi versions, use systemd services instead.
+7.a Run server at startup
+
+`sudo nano /etc/systemd/system/nx584.service`
+
+Add the following (or similar):
+`
+[Unit]
+Description=NX584 daemon
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/usr/local/bin/
+ExecStart=/usr/local/bin/nx584_server --config /home/pi/config.ini --serial /dev/ttyUSB0 --baudrate 9600 --listen localhost --port 5007 --log /home/pi/nx585.log
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+`
+
+Reload the systemd files
+ `systemctl daemon-reload`
+
+Enable the new servce you created. 
+ `systemctl enable nx584.service`
+
+
+
+7.b Alternative method "This do not function on newer rpi versions, use 7a systemd services instead."
+ 
+Run pynx584_server at startup by modifying /etc/rc.local
 `sudo nano /etc/rc.local`
 
 Add the following line (or similar):
 
 `sudo su - pi -c '/usr/local/bin/nx584_server --config /home/pi/config.ini --serial /dev/ttyUSB0 --baudrate 9600 --listen 192.168.1.100 --port 5007 --log /home/pi/nx584.log'`
-
+--------------------------------------------------------------------------
 Nb. This will log output to /home/pi/nx584.log. Make sure log file exists, and that pi user has access to it:
 
 `sudo chown pi /home/pi/nx584.log`
