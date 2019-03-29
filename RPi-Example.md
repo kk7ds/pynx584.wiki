@@ -66,7 +66,7 @@ Nb. This will log output to /home/pi/nx584.log. Make sure log file exists, and t
 `sudo chown pi /home/pi/nx584.log`
 
 Reload the systemd files
-
+`sudo su`
 `systemctl daemon-reload`
 
 Enable the new servce you created. 
@@ -75,7 +75,7 @@ Enable the new servce you created.
 
 
 
-_8. Alternative method "This do not function on newer rpi versions, use 7. systemd service instead."_
+_. **Alternative method "This do not function on newer rpi versions**, use 7. systemd service instead."_
  
 _Run pynx584_server at startup by modifying /etc/rc.local_
 
