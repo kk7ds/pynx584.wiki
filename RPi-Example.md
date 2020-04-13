@@ -1,4 +1,4 @@
-1. Install latest version of Minibian (or your favourite flavour of Raspbian)
+1. Install latest version of Raspbian. You may like to consider a light weight variant like Raspbian Lite ()https://www.raspberrypi.org/downloads/raspbian/)
 
 2. Change locale, timezone etc:
 
