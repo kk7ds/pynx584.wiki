@@ -75,7 +75,7 @@ Enable the new servce you created.
 
 
 
-_. **Alternative method "This do not function on newer rpi versions**, use 7. systemd service instead."_
+_. **Alternative method "This does not function on newer rpi versions**, use 7. systemd service instead."_
  
 _Run pynx584_server at startup by modifying /etc/rc.local_
 
