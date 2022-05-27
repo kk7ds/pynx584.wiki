@@ -56,8 +56,6 @@ The below features can be used as a baseline set to allow interfacing with the p
              		5 - Primary Keypad Function with PIN (OPTIONAL)
              		7 - Secondary Keypad Function (OPTIONAL)
              		8 - Zone Bypass Toggle (OPTIONAL)
-
-Per the resolution in this issue https://github.com/kk7ds/pynx584/issues/43, on the NX-8E, 
-Loc 23, Segment 1, Option 1 "Quick Arm" needs to be turned on in order to arm and disarm the alarm using pynx584.
-
 ```
+
+Per the resolution in this issue https://github.com/kk7ds/pynx584/issues/43, on the NX-8E, Loc 23, Segment 1, Option 1 "Quick Arm" needs to be turned on in order to arm and disarm the alarm using pynx584.
